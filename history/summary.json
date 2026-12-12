@@ -31,9 +31,9 @@
     "slug": "c21-coastto-coast",
     "status": "up",
     "uptime": "95.27%",
-    "uptimeDay": "7.82%",
-    "uptimeWeek": "66.15%",
-    "uptimeMonth": "60.05%",
+    "uptimeDay": "39.67%",
+    "uptimeWeek": "67.14%",
+    "uptimeMonth": "61.10%",
     "uptimeYear": "87.99%",
     "time": 2604,
     "timeDay": 1149,
@@ -139,16 +139,16 @@
     "url": "https://www.floridagulfbeachrealty.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.floridagulfbeachrealty.com.ico",
     "slug": "fl-gulf-beach-re",
-    "status": "down",
-    "uptime": "98.66%",
-    "uptimeDay": "92.19%",
-    "uptimeWeek": "98.88%",
-    "uptimeMonth": "99.74%",
-    "uptimeYear": "96.95%",
+    "status": "up",
+    "uptime": "98.62%",
+    "uptimeDay": "60.36%",
+    "uptimeWeek": "94.34%",
+    "uptimeMonth": "98.70%",
+    "uptimeYear": "96.86%",
     "time": 637,
-    "timeDay": 194,
-    "timeWeek": 376,
-    "timeMonth": 492,
+    "timeDay": 284,
+    "timeWeek": 375,
+    "timeMonth": 488,
     "timeYear": 613,
     "dailyMinutesDown": {
       "2025-12-19": 34,
@@ -222,7 +222,7 @@
       "2026-10-09": 173,
       "2026-10-08": 55,
       "2026-11-05": 523,
-      "2026-12-12": 112
+      "2026-12-12": 571
     }
   }
 ]
