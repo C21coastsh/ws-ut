@@ -31,19 +31,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.c21coasttocoast.com.ico",
     "slug": "c21-coastto-coast",
     "status": "down",
-    "uptime": "95.14%",
-    "uptimeDay": "67.63%",
+    "uptime": "95.18%",
+    "uptimeDay": "67.24%",
     "uptimeWeek": "55.71%",
-    "uptimeMonth": "63.63%",
-    "uptimeYear": "87.56%",
+    "uptimeMonth": "63.61%",
+    "uptimeYear": "87.66%",
     "time": 2607,
     "timeDay": 931,
     "timeWeek": 924,
     "timeMonth": 1082,
     "timeYear": 2663,
     "dailyMinutesDown": {
-      "2026-09-10": 756,
-      "2026-09-09": 473,
+      "2026-09-10": 704,
       "2026-09-12": 654,
       "2026-09-11": 1232,
       "2026-09-13": 442,
@@ -135,7 +134,8 @@
       "2026-12-14": 1214,
       "2026-12-17": 1311,
       "2026-12-16": 831,
-      "2026-12-18": 466
+      "2026-12-18": 466,
+      "2026-12-19": 12
     }
   },
   {
