@@ -13,7 +13,7 @@
     "time": 618,
     "timeDay": 581,
     "timeWeek": 852,
-    "timeMonth": 730,
+    "timeMonth": 738,
     "timeYear": 651,
     "dailyMinutesDown": {
       "2026-02-10": 272,
@@ -33,12 +33,12 @@
     "status": "up",
     "uptime": "95.14%",
     "uptimeDay": "43.36%",
-    "uptimeWeek": "56.31%",
-    "uptimeMonth": "59.97%",
+    "uptimeWeek": "57.32%",
+    "uptimeMonth": "60.18%",
     "uptimeYear": "87.42%",
     "time": 2570,
     "timeDay": 937,
-    "timeWeek": 968,
+    "timeWeek": 934,
     "timeMonth": 992,
     "timeYear": 2677,
     "dailyMinutesDown": {
@@ -155,7 +155,7 @@
     "time": 625,
     "timeDay": 314,
     "timeWeek": 442,
-    "timeMonth": 419,
+    "timeMonth": 422,
     "timeYear": 597,
     "dailyMinutesDown": {
       "2026-01-01": 65,
